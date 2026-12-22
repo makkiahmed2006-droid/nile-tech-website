@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nile Tech Solutions &amp; Consulting</title>
+  <meta name="description" content="Nile Tech Solutions & Consulting helps startups and SMEs in Egypt, Sudan, and the MENA region improve operations through AI automation, data analytics, IT consulting, and digital solutions." />
+  <meta name="keywords" content="Nile Tech, IT consulting, AI automation, data analytics, digital solutions, Egypt, Sudan, MENA, SME technology" />
+  <meta name="author" content="Nile Tech Solutions & Consulting" />
+  <meta property="og:title" content="Nile Tech Solutions & Consulting" />
+  <meta property="og:description" content="Transforming Businesses Through Intelligent Technology." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Inter (English) & Cairo (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Nile Tech Home">
+        <span class="brand-mark">
+          <img src="assets/nile-tech-logo.png" alt="Nile Tech Solutions and Consulting Logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">NILE TECH</span>
+          <span class="brand-sub" data-i18n="brand.sub">Solutions &amp; Consulting</span>
+        </span>
+      </a>
+
+      <!-- Desktop & Mobile Nav Links -->
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About Us</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#industries" data-i18n="nav.industries">Industries</a>
+        <a href="#approach" data-i18n="nav.approach">Our Approach</a>
+        <a href="#work" data-i18n="nav.work">Our Work</a>
+        <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact Us</a>
+      </nav>
+
+      <!-- Actions: Language Switcher + Mobile Menu Toggle -->
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="en" id="btnEn">EN</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="ar" id="btnAr">AR</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge" data-i18n="hero.badge">
+            Technology Consulting &bull; Egypt, Sudan &amp; MENA
+          </div>
+          <h1 data-i18n="hero.title">Transforming Businesses Through Intelligent Technology.</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            We help businesses work smarter through AI automation, data analytics, and innovative digital solutions.
+          </p>
+          <div class="hero-buttons">
+            <a href="#services" class="btn btn-primary" data-i18n="hero.btnServices">Explore Our Services</a>
+            <a href="#contact" class="btn btn-outline-light" data-i18n="hero.btnContact">Contact Us</a>
+          </div>
+        </div>
+
+        <!-- Abstract Technology Visual -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="tech-card">
+            <div class="tech-card-header">
+              <span class="dot cyan"></span>
+              <span class="dot light"></span>
+              <span class="dot muted"></span>
+            </div>
+            <div class="tech-grid-lines">
+              <div class="tech-node node-1">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a4 4 0 0 1 4 4v2h1a3 3 0 0 1 0 6h-1v2a4 4 0 0 1-8 0v-2H7a3 3 0 0 1 0-6h1V6a4 4 0 0 1 4-4z"/></svg>
+                <span data-i18n="hero.node1">AI Automation</span>
+              </div>
+              <div class="tech-node node-2">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+                <span data-i18n="hero.node2">Data Analytics</span>
+              </div>
+              <div class="tech-node node-3">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg>
+                <span data-i18n="hero.node3">Digital Solutions</span>
+              </div>
+              <div class="tech-node node-4">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                <span data-i18n="hero.node4">System Integration</span>
+              </div>
+            </div>
+            <div class="tech-pulse-line"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT US ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">Who We Are</span>
+          <h2 data-i18n="about.title">About Nile Tech Solutions &amp; Consulting</h2>
+          <p data-i18n="about.lead">
+            NILE TECH operates remotely from Egypt, partnering with startups and small-to-medium businesses across Egypt, Sudan, and the wider MENA region to modernize operations through intelligent technology, automation, and data-driven decision making.
+          </p>
+        </div>
+
+        <div class="mission-grid">
+          <article class="info-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>
+            </div>
+            <h3 data-i18n="about.missionTitle">Our Mission</h3>
+            <p data-i18n="about.missionText">
+              To empower growing businesses with practical, intelligent technology solutions that streamline daily workflows, reduce manual effort, and support clearer strategic decisions.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3 data-i18n="about.visionTitle">Our Vision</h3>
+            <p data-i18n="about.visionText">
+              To be a trusted technology consulting partner for startups and SMEs across Egypt, Sudan, and the MENA region as they adopt AI, analytics, and modern digital tools.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 data-i18n="about.commitTitle">Our Commitment</h3>
+            <p data-i18n="about.commitText">
+              We focus on clarity, reliability, and measurable operational fit—ensuring every recommendation and digital solution directly serves your business goals.
+            </p>
+          </article>
+        </div>
+
+        <!-- Founders -->
+        <div class="founders-block reveal">
+          <h3 class="subsection-title" data-i18n="about.foundersTitle">Leadership &amp; Founders</h3>
+          <div class="founders-grid">
+            <div class="founder-card">
+              <div class="founder-avatar" aria-hidden="true">MA</div>
+              <div>
+                <h4 data-i18n="about.founder1Name">Makki Ahmed Makki</h4>
+                <p class="founder-role" data-i18n="about.founder1Role">Founder &amp; CEO</p>
+              </div>
+            </div>
+            <div class="founder-card">
+              <div class="founder-avatar cyan" aria-hidden="true">MH</div>
+              <div>
+                <h4 data-i18n="about.founder2Name">Mohmmed Hassan Adam</h4>
+                <p class="founder-role" data-i18n="about.founder2Role">Co-Founder, AI Solutions</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="services.eyebrow">What We Do</span>
+          <h2 data-i18n="services.title">Our Services</h2>
+          <p data-i18n="services.lead">
+            Tailored consulting and implementation services designed to help startups and SMEs operate smarter and scale sustainably.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a3 3 0 0 0-3 3v1H7a2 2 0 0 0-2 2v2H4a1 1 0 0 0 0 2h1v2a2 2 0 0 0 2 2h2v1a3 3 0 0 0 6 0v-1h2a2 2 0 0 0 2-2v-2h1a1 1 0 0 0 0-2h-1V9a2 2 0 0 0-2-2h-2V6a3 3 0 0 0-3-3z"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <h3 data-i18n="services.s1Title">AI Solutions &amp; Automation</h3>
+            <p data-i18n="services.s1Desc">
+              Automate repetitive tasks, enhance customer interactions, and integrate intelligent tools into your daily business workflows.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+            </div>
+            <h3 data-i18n="services.s2Title">Data Analytics &amp; Business Intelligence</h3>
+            <p data-i18n="services.s2Desc">
+              Turn raw business data into clear dashboards, actionable insights, and reliable reporting for better decision making.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="6" rx="1"/><rect x="2" y="15" width="20" height="6" rx="1"/><path d="M6 6h.01M6 18h.01M12 9v6"/></svg>
+            </div>
+            <h3 data-i18n="services.s3Title">IT Consulting &amp; Network Planning</h3>
+            <p data-i18n="services.s3Desc">
+              Practical guidance on technology roadmaps, infrastructure planning, and reliable network architecture for growing teams.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M8 14l-2 2 2 2M16 14l2 2-2 2M13 13l-2 6"/></svg>
+            </div>
+            <h3 data-i18n="services.s4Title">Website Development &amp; Digital Solutions</h3>
+            <p data-i18n="services.s4Desc">
+              Responsive, modern websites and digital platforms built to strengthen your online presence and serve your customers effectively.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.7 7.5l2.1 7.8M15.3 7.5l-2.1 7.8M9 6h6"/></svg>
+            </div>
+            <h3 data-i18n="services.s5Title">System Integration &amp; Workflow Optimization</h3>
+            <p data-i18n="services.s5Desc">
+              Connect your software tools, remove operational bottlenecks, and build smoother end-to-end processes across departments.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INDUSTRIES ================= -->
+    <section class="section" id="industries">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="industries.eyebrow">Sectors We Aim To Serve</span>
+          <h2 data-i18n="industries.title">Industries</h2>
+          <p data-i18n="industries.lead">
+            Our consulting approach adapts to the operational realities of diverse sectors across the region.
+          </p>
+        </div>
+
+        <div class="industries-grid">
+          <div class="industry-card reveal">
+            <span class="industry-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+            </span>
+            <h3 data-i18n="industries.i1">Retail &amp; E-commerce</h3>
+          </div>
+
+          <div class="industry-card reveal">
+            <span class="industry-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </span>
+            <h3 data-i18n="industries.i2">Education &amp; Training</h3>
+          </div>
+
+          <div class="industry-card reveal">
+            <span class="industry-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </span>
+            <h3 data-i18n="industries.i3">Professional Services</h3>
+          </div>
+
+          <div class="industry-card reveal">
+            <span class="industry-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </span>
+            <h3 data-i18n="industries.i4">Logistics &amp; Distribution</h3>
+          </div>
+
+          <div class="industry-card reveal">
+            <span class="industry-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+            </span>
+            <h3 data-i18n="industries.i5">Small and Medium Businesses (SMEs)</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR APPROACH ================= -->
+    <section class="section section-dark" id="approach">
+      <div class="container">
+        <div class="section-header light reveal">
+          <span class="section-eyebrow cyan-text" data-i18n="approach.eyebrow">How We Work</span>
+          <h2 data-i18n="approach.title">Our Approach</h2>
+          <p data-i18n="approach.lead">
+            A clear, structured four-step methodology to take your business from challenge to measurable improvement.
+          </p>
+        </div>
+
+        <div class="approach-grid">
+          <div class="step-card reveal">
+            <div class="step-number">01</div>
+            <h3 data-i18n="approach.step1Title">Discover</h3>
+            <p data-i18n="approach.step1Desc">Understand the client’s needs.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number">02</div>
+            <h3 data-i18n="approach.step2Title">Design</h3>
+            <p data-i18n="approach.step2Desc">Develop the right technology strategy.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number">03</div>
+            <h3 data-i18n="approach.step3Title">Deliver</h3>
+            <p data-i18n="approach.step3Desc">Implement the proposed solution.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-number">04</div>
+            <h3 data-i18n="approach.step4Title">Improve</h3>
+            <p data-i18n="approach.step4Desc">Monitor performance and optimize results.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR WORK (PLACEHOLDERS ONLY) ================= -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow" data-i18n="work.eyebrow">Portfolio &amp; Case Studies</span>
+          <h2 data-i18n="work.title">Our Work</h2>
+          <p data-i18n="work.lead">
+            This space is reserved for upcoming projects and case studies. We do not publish fictional clients or fabricated results—real engagements will be featured here as they are completed.
+          </p>
+        </div>
+
+        <div class="work-grid">
+          <article class="placeholder-card reveal">
+            <div class="placeholder-tag" data-i18n="work.tag">Placeholder &bull; Coming Soon</div>
+            <div class="placeholder-graphic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3 data-i18n="work.card1Title">Future Case Study 01</h3>
+            <p data-i18n="work.card1Desc">Reserved for an upcoming AI Solutions &amp; Automation project summary.</p>
+          </article>
+
+          <article class="placeholder-card reveal">
+            <div class="placeholder-tag" data-i18n="work.tag">Placeholder &bull; Coming Soon</div>
+            <div class="placeholder-graphic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg>
+            </div>
+            <h3 data-i18n="work.card2Title">Future Case Study 02</h3>
+            <p data-i18n="work.card2Desc">Reserved for an upcoming Data Analytics &amp; Business Intelligence engagement.</p>
+          </article>
+
+          <article class="placeholder-card reveal">
+            <div class="placeholder-tag" data-i18n="work.tag">Placeholder &bull; Coming Soon</div>
+            <div class="placeholder-graphic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+            </div>
+            <h3 data-i18n="work.card3Title">Future Case Study 03</h3>
+            <p data-i18n="work.card3Desc">Reserved for an upcoming Website Development &amp; System Integration project.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT US ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">Get In Touch</span>
+            <h2 data-i18n="contact.title">Contact Us</h2>
+            <p data-i18n="contact.lead">
+              Ready to discuss how intelligent technology can support your business? Reach out to start a conversation.
+            </p>
+
+            <div class="contact-details">
+              <div class="detail-item">
+                <span class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="contact.locLabel">Operating Base</strong>
+                  <span data-i18n="contact.locValue">Remote from Egypt &mdash; Serving Egypt, Sudan &amp; MENA</span>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="contact.emailLabel">Email</strong>
+                  <span data-i18n="contact.emailPlaceholder">[Placeholder: Replace with company email]</span>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.19a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="contact.phoneLabel">Phone / WhatsApp</strong>
+                  <span data-i18n="contact.phonePlaceholder">[Placeholder: Replace with business phone]</span>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="contact.socialLabel">Social Profiles</strong>
+                  <span data-i18n="contact.socialPlaceholder">[Placeholder: Add LinkedIn / social links here]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal">
+            <!-- Notice explaining backend/email service requirement -->
+            <div class="form-notice" role="note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              <span data-i18n="contact.notice">
+                Note: This is a static front-end form. To actually send and receive messages, connect it to a backend API or an email service (such as Formspree, EmailJS, or a custom server).
+              </span>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" data-i18n="contact.labelName">Name</label>
+                  <input type="text" id="name" name="name" required data-i18n-placeholder="contact.phName" placeholder="Your full name" />
+                </div>
+                <div class="form-group">
+                  <label for="email" data-i18n="contact.labelEmail">Email</label>
+                  <input type="email" id="email" name="email" required data-i18n-placeholder="contact.phEmail" placeholder="you@company.com" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="company" data-i18n="contact.labelCompany">Company</label>
+                  <input type="text" id="company" name="company" data-i18n-placeholder="contact.phCompany" placeholder="Company or startup name" />
+                </div>
+                <div class="form-group">
+                  <label for="service" data-i18n="contact.labelService">Service Required</label>
+                  <select id="service" name="service" required>
+                    <option value="" disabled selected data-i18n="contact.optSelect">Select a service</option>
+                    <option value="ai" data-i18n="services.s1Title">AI Solutions &amp; Automation</option>
+                    <option value="data" data-i18n="services.s2Title">Data Analytics &amp; Business Intelligence</option>
+                    <option value="it" data-i18n="services.s3Title">IT Consulting &amp; Network Planning</option>
+                    <option value="web" data-i18n="services.s4Title">Website Development &amp; Digital Solutions</option>
+                    <option value="integration" data-i18n="services.s5Title">System Integration &amp; Workflow Optimization</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message" data-i18n="contact.labelMessage">Message</label>
+                <textarea id="message" name="message" rows="5" required data-i18n-placeholder="contact.phMessage" placeholder="Briefly describe your goals or challenge..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" data-i18n="contact.btnSubmit">Send Message</button>
+
+              <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <img src="assets/nile-tech-logo.png" alt="Nile Tech Solutions and Consulting Logo" class="footer-logo" />
+        <strong data-i18n="footer.company">Nile Tech Solutions &amp; Consulting</strong>
+        <p data-i18n="footer.tagline">Transforming Businesses Through Intelligent Technology.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About Us</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#work" data-i18n="nav.work">Our Work</a>
+        <a href="#contact" data-i18n="nav.contact">Contact Us</a>
+      </div>
+      <div class="footer-copy">
+        <span>&copy; <span id="year"></span> <span data-i18n="footer.rights">Nile Tech Solutions &amp; Consulting. All rights reserved.</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
